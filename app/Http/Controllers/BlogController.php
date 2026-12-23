@@ -236,8 +236,8 @@ class BlogController extends Controller
                 try {
                     $response = Http::withHeaders([
                         'Accept' => 'application/json',
-                        'X-API-KEY' => 'pk_JROGfCHoFRcJFlGZ68Ff7BPSxdVSyqvJ',
-                    ])->timeout(3)->get('https://blogs.task19.com/api/v1/projects/blogs');
+                        'X-API-KEY' => 'pk_e60dd4e9c13b863953f904452b7b0018dbca60c8b246ad59',
+                    ])->timeout(5)->get('https://writepost.app/api/v1/projects/blogs?page=1&per_page=12');
                     $response->throw();
                     $apiBlogs = $response->json('blogs');
                     if (!is_array($apiBlogs)) {
@@ -252,14 +252,14 @@ class BlogController extends Controller
 
             if (is_array($apiBlogs)) {
                 foreach ($apiBlogs as $blog) {
-                    $slug = Str::slug($blog['title'] ?? '');
+                    $slug = !empty($blog['slug']) ? $blog['slug'] : Str::slug($blog['title'] ?? '');
                     if ($slug && !isset($slugsSeen[$slug])) {
                         $contentHtml = '';
                         if (isset($blog['sections']) && is_array($blog['sections'])) {
                             foreach ($blog['sections'] as $section) {
                                 if (!empty($section['image_path'])) {
-                                    $imgUrl = str_starts_with($section['image_path'], '/') 
-                                        ? 'https://blogs.task19.com' . $section['image_path'] 
+                                    $imgUrl = str_starts_with($section['image_path'], '/')
+                                        ? 'https://writepost.app' . $section['image_path']
                                         : $section['image_path'];
                                     $contentHtml .= '<div class="blog-section-image" style="margin: 2rem 0; text-align: center;"><img src="' . htmlspecialchars($imgUrl) . '" style="max-width: 100%; border-radius: 8px;"></div>';
                                 }
@@ -275,6 +275,24 @@ class BlogController extends Controller
                             }
                         }
 
+                        if ($contentHtml === '' && !empty($blog['content'])) {
+                            $rawContent = $blog['content'];
+                            if ($rawContent !== strip_tags($rawContent)) {
+                                $contentHtml = '<div style="margin-bottom: 1.5rem; line-height: 1.8;">' . $rawContent . '</div>';
+                            } else {
+                                $contentHtml = '<p style="margin-bottom: 1.5rem; line-height: 1.8;">' . nl2br(htmlspecialchars($rawContent)) . '</p>';
+                            }
+                        }
+
+                        $image = $blog['cover_image_url'] ?? '';
+                        if ($image === '' && !empty($blog['cover_image'])) {
+                            $image = str_starts_with($blog['cover_image'], '/')
+                                ? 'https://writepost.app' . $blog['cover_image']
+                                : $blog['cover_image'];
+                        }
+
+                        $publishedAt = $blog['published_at'] ?? $blog['created_at'] ?? null;
+
                         $articles[] = [
                             'title' => $blog['title'],
                             'slug' => $slug,
@@ -282,10 +300,10 @@ class BlogController extends Controller
                             'excerpt' => $blog['excerpt'] ?? Str::limit(strip_tags($contentHtml), 140),
                             'content' => $contentHtml ?: '<p>' . ($blog['excerpt'] ?? '') . '</p>',
                             'read_time' => $blog['read_time'] ?? '4 min read',
-                            'date' => isset($blog['created_at']) ? \Carbon\Carbon::parse($blog['created_at'])->format('F j, Y') : date('F j, Y'),
-                            'created_at' => $blog['created_at'] ?? now()->toDateTimeString(),
+                            'date' => $publishedAt ? \Carbon\Carbon::parse($publishedAt)->format('F j, Y') : date('F j, Y'),
+                            'created_at' => $publishedAt ?? now()->toDateTimeString(),
                             'updated_at' => $blog['updated_at'] ?? now()->toDateTimeString(),
-                            'image' => isset($blog['cover_image']) && str_starts_with($blog['cover_image'], '/') ? 'https://blogs.task19.com' . $blog['cover_image'] : ($blog['cover_image'] ?? ''),
+                            'image' => $image,
                         ];
                         $slugsSeen[$slug] = true;
                     }
