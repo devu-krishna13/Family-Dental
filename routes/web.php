@@ -11,6 +11,11 @@ Route::get('/', function () {
     return view('welcome', compact('latestArticles'));
 });
 
+Route::get('/home-1', function () {
+    $latestArticles = BlogController::getLatestArticles();
+    return view('home-1', compact('latestArticles'));
+});
+
 Route::get('/services', function () {
     return view('services');
 })->name('services');

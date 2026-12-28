@@ -237,13 +237,13 @@ class BlogController extends Controller
                     $response = Http::withHeaders([
                         'Accept' => 'application/json',
                         'X-API-KEY' => 'pk_e60dd4e9c13b863953f904452b7b0018dbca60c8b246ad59',
-                    ])->timeout(5)->get('https://writepost.app/api/v1/projects/blogs?page=1&per_page=12');
+                    ])->timeout(5)->get('https://writepost.app/api/v1/projects/blogs?page=1&per_page=50');
                     $response->throw();
                     $apiBlogs = $response->json('blogs');
                     if (!is_array($apiBlogs)) {
                         throw new \UnexpectedValueException('Invalid external blog response');
                     }
-                    Cache::put('blogs.external.fresh', $apiBlogs, now()->addMinutes(5));
+                    Cache::put('blogs.external.fresh', $apiBlogs, now()->addMinute());
                     Cache::put('blogs.external.last-success', $apiBlogs, now()->addDays(7));
                 } catch (\Exception $e) {
                     $apiBlogs = Cache::get('blogs.external.last-success', []);
@@ -252,6 +252,9 @@ class BlogController extends Controller
 
             if (is_array($apiBlogs)) {
                 foreach ($apiBlogs as $blog) {
+                    if (isset($blog['status']) && $blog['status'] !== 'published') {
+                        continue;
+                    }
                     $slug = !empty($blog['slug']) ? $blog['slug'] : Str::slug($blog['title'] ?? '');
                     if ($slug && !isset($slugsSeen[$slug])) {
                         $contentHtml = '';
@@ -321,6 +324,13 @@ class BlogController extends Controller
             }
         }
         unset($article);
+
+        // Sort all merged articles newest-first so newly added posts always appear at the top.
+        usort($articles, function ($a, $b) {
+            $timeA = strtotime($a['created_at'] ?? '') ?: 0;
+            $timeB = strtotime($b['created_at'] ?? '') ?: 0;
+            return $timeB <=> $timeA;
+        });
 
         return $articles;
     }

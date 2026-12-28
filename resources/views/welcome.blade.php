@@ -210,20 +210,8 @@
                     </a>
                 </div>
 
-                <!-- Camp Offer Card -->
-                <div id="community-outreach" class="camp-offer-banner" style="margin-top: 3rem; text-align: left;">
-                    <div>
-                        <span class="camp-offer-tag">COMMUNITY OUTREACH</span>
-                        <h4 style="color: #92400e;">Free Oral Screening & 15% Scaling Discount</h4>
-                        <p style="color: #78350f; font-size: 0.95rem; margin-bottom: 0;">Use Coupon Code: <strong>FD-CAMP15</strong> for your complimentary oral checkup and 15% discount on ultrasonic scaling.</p>
-                    </div>
-                    <a href="https://wa.me/917012761098?text=Hello%20Dr.%20Farhana,%20I%20would%20like%20to%20redeem%20the%20FD-CAMP15%20card." target="_blank" class="btn btn-primary" style="font-size: 0.9rem;">
-                        Redeem via WhatsApp
-                    </a>
-                </div>
-
                 <!-- Google Review Standee Card -->
-                <div id="clinic-reviews" class="review-engine-banner" style="margin-top: 2rem; text-align: left;">
+                <div id="clinic-reviews" class="review-engine-banner" style="margin-top: 3rem; text-align: left;">
                     <div class="review-engine-info">
                         <div class="review-engine-stars">
                             <span class="review-rating-icons" aria-label="5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
