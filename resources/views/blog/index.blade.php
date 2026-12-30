@@ -44,7 +44,7 @@
             @endif
         </div>
         <div style="flex: 1.15 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-            <p style="margin: 0; font-size: 15px; color: #4C5A51">{{ $featured['category'] ?? 'Dental Care' }}</p>
+            <p style="margin: 0; font-size: 15px; color: #4C5A51">{{ $featured['category'] ?? 'Dental Care' }}@if(!empty($featured['date'])) · {{ $featured['date'] }}@endif</p>
             <h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.14; font-weight: 400; letter-spacing: -0.025em; text-wrap: balance">{{ $featured['title'] }}</h2>
             <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4C5A51; max-width: 48ch">{{ $featured['excerpt'] }}</p>
             <span style="align-self: flex-start; color: #1E3B2E; font-size: 17px; font-weight: 500; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; padding-top: 6px">Read the article</span>
@@ -74,7 +74,7 @@
                     </div>
                 @endif
             </div>
-            <p style="margin: 18px 0 0; font-size: 15px; color: #4C5A51">{{ $article['category'] ?? 'Dental Care' }}</p>
+            <p style="margin: 18px 0 0; font-size: 15px; color: #4C5A51">{{ $article['category'] ?? 'Dental Care' }}@if(!empty($article['date'])) · {{ $article['date'] }}@endif</p>
             <h3 style="margin: 6px 0 0; font-size: 22px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.3">{{ $article['title'] }}</h3>
             <p style="margin: 8px 0 0; font-size: 16px; line-height: 1.55; color: #4C5A51">{{ $article['excerpt'] }}</p>
         </a>
