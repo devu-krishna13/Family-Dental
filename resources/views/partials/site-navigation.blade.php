@@ -1,7 +1,7 @@
 <div class="utility-bar">
     <div class="container utility-inner">
-        <span>Smile Corrections • Dental Veneers • Clear Aligners • Dental Implants</span>
-        <span>Approx. 20–25-min drive from Oachira & Kayamkulam <span aria-hidden="true">|</span> <a href="tel:+917012761098">Call: +91 70127 61098</a></span>
+        <span class="utility-slide is-active">Smile Corrections • Dental Veneers • Clear Aligners • Dental Implants</span>
+        <span class="utility-slide">Approx. 20–25-min drive from Oachira & Kayamkulam <span aria-hidden="true">|</span> <a href="tel:+917012761098">Call: +91 70127 61098</a></span>
     </div>
 </div>
 <header class="wireframe-header">

@@ -237,11 +237,21 @@ class BlogController extends Controller
                     $response = Http::withHeaders([
                         'Accept' => 'application/json',
                         'X-API-KEY' => 'pk_e60dd4e9c13b863953f904452b7b0018dbca60c8b246ad59',
-                    ])->timeout(5)->get('https://writepost.app/api/v1/projects/blogs?page=1&per_page=50');
+                    ])->timeout(5)->get('https://writepost.app/api/v1/projects/blogs?page=1&per_page=100');
                     $response->throw();
                     $apiBlogs = $response->json('blogs');
                     if (!is_array($apiBlogs)) {
                         throw new \UnexpectedValueException('Invalid external blog response');
+                    }
+                    $lastPage = (int) ($response->json('meta.last_page') ?? 1);
+                    for ($p = 2; $p <= $lastPage; $p++) {
+                        $nextResp = Http::withHeaders([
+                            'Accept' => 'application/json',
+                            'X-API-KEY' => 'pk_e60dd4e9c13b863953f904452b7b0018dbca60c8b246ad59',
+                        ])->timeout(5)->get("https://writepost.app/api/v1/projects/blogs?page={$p}&per_page=100");
+                        if ($nextResp->successful() && is_array($nextResp->json('blogs'))) {
+                            $apiBlogs = array_merge($apiBlogs, $nextResp->json('blogs'));
+                        }
                     }
                     Cache::put('blogs.external.fresh', $apiBlogs, now()->addMinute());
                     Cache::put('blogs.external.last-success', $apiBlogs, now()->addDays(7));
@@ -339,10 +349,15 @@ class BlogController extends Controller
     public function index(Request $request)
     {
         $selectedCategory = $request->query('category');
-        $categories = ['All', 'Aligners', 'Implants', 'General Care'];
-        
-        $articles = self::fetchAllArticles();
-        
+        $allArticles = self::fetchAllArticles();
+
+        $dynamicCategories = array_values(array_unique(array_filter(array_map(function ($blog) {
+            return trim((string) ($blog['category'] ?? ''));
+        }, $allArticles))));
+        $categories = array_merge(['All'], $dynamicCategories);
+
+        $articles = $allArticles;
+
         // Filter by category if selected
         if ($selectedCategory && $selectedCategory !== 'All') {
             $articles = array_values(array_filter($articles, function($blog) use ($selectedCategory) {
@@ -351,7 +366,7 @@ class BlogController extends Controller
         }
 
         $page = max(1, (int) $request->query('page', 1));
-        $perPage = 6;
+        $perPage = max(100, count($articles));
         $articles = new LengthAwarePaginator(
             array_slice($articles, ($page - 1) * $perPage, $perPage),
             count($articles),

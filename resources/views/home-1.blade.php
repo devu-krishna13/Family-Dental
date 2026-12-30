@@ -50,13 +50,8 @@
             </div>
         </section>
 
-        <!-- Section 02: Editorial Introduction & Trust Bar -->
+        <!-- Section 02: Trust Bar -->
         <section class="trust-bar">
-            <div class="container">
-                <div class="editorial-intro-block">
-                    <h2>Trusted expertise, tailored care, and lasting smiles. <span class="intro-muted">Welcoming families from Oachira, Kayamkulam and Karunagappally with gentle, transparent dentistry.</span></h2>
-                </div>
-            </div>
             <div class="container trust-inner">
                 <div class="trust-item">
                     <div class="trust-value">4.9 <i class="fas fa-star" style="color: #fbbf24; font-size: 1.75rem;"></i>

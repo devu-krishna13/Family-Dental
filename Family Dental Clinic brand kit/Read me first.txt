@@ -1,0 +1,13 @@
+Family Dental Clinic brand kit
+
+1 Logo            SVG for the website and printers, PNG for everyday use, PDF for print
+                  colour: on white or pale backgrounds
+                  white-and-gold: on green or dark backgrounds
+                  black or white: when only one colour is possible
+2 Website         header logo, footer logo, email signature logo, share image
+3 Favicons        copy every file to the root folder of the website, then add the lines in add-to-head.html
+4 Social media    profile pictures, covers, posts, stories, highlight covers
+Brand guide.pdf   logo versions, colours and lettering
+
+Font: Albert Sans, free from Google Fonts
+https://fonts.google.com/specimen/Albert+Sans

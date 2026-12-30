@@ -1,171 +1,112 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Dental Health & Treatment Guides | FamilyDentalCare Kanjippuzha, Vallikunnam</title>
-    <meta name="description" content="Read expert dental guides on Invisible Aligners cost, single-sitting root canal, and dental implants in Vallikunnam, Kambisseri, and Kayamkulam by Dr. Farhana (BDS).">
-    <meta name="keywords" content="dental clinic in Vallikunnam, clear aligners price Vallikunnam, root canal treatment cost Vallikunnam, braces cost Alappuzha, Dr Farhana dentist Vallikunnam">
-    <link rel="canonical" href="https://familydentalcare.in/blog">
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}?v={{ filemtime(public_path('css/style.css')) }}">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
-    @include('partials.dentist-schema')
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dental Blog: Aligners, Implants and Veneers Explained | Family Dental Clinic</title>
+<meta name="description" content="Articles on clear aligners, implants, veneers and everyday dental care from Family Dental Clinic, Alappuzha.">
+<link rel="canonical" href="https://familydentalcare.in/blog">
+<meta property="og:title" content="Dental Blog: Aligners, Implants and Veneers Explained | Family Dental Clinic">
+<meta property="og:description" content="Articles on clear aligners, implants, veneers and everyday dental care from Family Dental Clinic, Alappuzha.">
+<meta property="og:url" content="https://familydentalcare.in/blog">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ url('/share-image.png') }}">
+@include('partials.brand-head-icons')
+@include('partials.dentist-schema')
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300..700&amp;family=Anek+Malayalam:wght@400..500&amp;display=swap">
+<link rel="stylesheet" href="{{ asset('css/site.css') }}">
 </head>
-<body class="wireframe-page">
+<body>
+<div style="font-family: 'Albert Sans', 'Anek Malayalam', sans-serif; background: #ffffff; color: #17231C">
+@include('partials.brand-navigation')
+<main>
+<section style="background: #ffffff; color: #17231C; box-sizing: border-box; padding: clamp(40px, 5vw, 72px) clamp(22px, 5vw, 72px) clamp(56px, 8vw, 112px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<h1 style="margin: 0; font-size: clamp(40px, 4.7vw, 68px); line-height: 1.04; font-weight: 400; letter-spacing: -0.035em; text-wrap: balance">Blog</h1>
 
-    <!-- Header Navigation -->
-    @include('partials.site-navigation')
+@if($articles->count() > 0)
+    @php
+        $featured = $articles->first();
+        $rest = $articles->slice(1);
+    @endphp
 
-    <main style="padding-top: 5rem; background-color: #FAF9F6;">
-        <!-- Blog Intro Section -->
-        <section style="padding: 1.5rem 0 1rem;">
-            <div class="container">
-                <div class="section-header" style="text-align: center; margin-bottom: 3.5rem; max-width: 800px; margin-left: auto; margin-right: auto;">
-                    <h1 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 3.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 1rem; letter-spacing: -1px;">Blogs</h1>
-                    <p style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.25rem; line-height: 1.6; color: var(--text-muted); max-width: 650px; margin: 0 auto; font-style: italic; font-weight: 400;">
-                        Our personal blog focused on keeping your smile healthy and beautiful, sharing helpful guides and insights.
-                    </p>
+    @if($featured && $articles->currentPage() === 1)
+    <a class="row" href="{{ route('blog.show', $featured['slug']) }}" style="color: #17231C; text-decoration: none; display: flex; flex-wrap: wrap; align-items: center; gap: 32px clamp(32px, 6vw, 80px)">
+        <div style="flex: 1 1 360px; min-width: 0; background: #EEF2EC; border-top-left-radius: clamp(60px, 9vw, 120px); overflow: hidden; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center;">
+            @if(!empty($featured['image']))
+                <img src="{{ $featured['image'] }}" alt="{{ $featured['title'] }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+            @else
+                <div style="padding: clamp(28px, 5vw, 64px); width: 100%;">
+                    <svg viewBox="0 0 200 156" role="img" aria-label="{{ $featured['category'] ?? 'Dental article' }}" style="display: block; width: 100%;" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><rect x="36" y="26" width="128" height="112" rx="8" fill="#fff"/><path d="M36 54H164M66 16V36M134 16V36" stroke-linecap="round"/><rect x="50" y="66" width="13" height="13" rx="3" fill="#C8B18F"/><rect x="71" y="66" width="13" height="13" rx="3" fill="#C8B18F"/><rect x="92" y="66" width="13" height="13" rx="3" fill="#C8B18F"/><rect x="113" y="66" width="13" height="13" rx="3" fill="#fff"/><rect x="134" y="66" width="13" height="13" rx="3" fill="#fff"/></svg>
                 </div>
+            @endif
+        </div>
+        <div style="flex: 1.15 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+            <p style="margin: 0; font-size: 15px; color: #4C5A51">{{ $featured['category'] ?? 'Dental Care' }}</p>
+            <h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.14; font-weight: 400; letter-spacing: -0.025em; text-wrap: balance">{{ $featured['title'] }}</h2>
+            <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4C5A51; max-width: 48ch">{{ $featured['excerpt'] }}</p>
+            <span style="align-self: flex-start; color: #1E3B2E; font-size: 17px; font-weight: 500; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; padding-top: 6px">Read the article</span>
+        </div>
+    </a>
+    @endif
 
-                <!-- Category Filters -->
-                <div class="blog-filters" style="margin-bottom: 1.5rem;">
-                    @foreach($categories as $category)
-                        <a href="{{ route('blog.index', ['category' => $category === 'All' ? null : $category]) }}" 
-                           class="filter-pill {{ ($selectedCategory == $category || (!$selectedCategory && $category == 'All')) ? 'active' : '' }}">
-                            {{ $category }}
-                        </a>
-                    @endforeach
-                </div>
-            </div>
-        </section>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 8px; border-top: 1px solid #C9D2CA">
+        @foreach($categories as $category)
+            @php $isActive = ($selectedCategory == $category || (!$selectedCategory && $category == 'All')); @endphp
+            <a href="{{ route('blog.index', ['category' => $category === 'All' ? null : $category]) }}"
+               style="text-decoration: none; font-size: 15px; font-weight: 500; padding: 9px 18px; border-radius: 3px; border: 1px solid {{ $isActive ? '#1E3B2E' : '#C9D2CA' }}; background: {{ $isActive ? '#1E3B2E' : '#ffffff' }}; color: {{ $isActive ? '#ffffff' : '#17231C' }}">
+                {{ $category }}
+            </a>
+        @endforeach
+    </div>
 
-        <!-- Articles Grid Section -->
-        <section style="padding: 0 0 6rem;">
-            <div class="container">
-                @if(count($articles) > 0)
-                    <div class="blog-grid-clean">
-                        @foreach($articles as $article)
-                            <article class="blog-card-clean">
-                                @if($article['image'])
-                                    <div class="blog-card-clean-image">
-                                        <a href="{{ route('blog.show', $article['slug']) }}">
-                                            <img src="{{ $article['image'] }}" alt="{{ $article['title'] }}">
-                                        </a>
-                                    </div>
-                                @endif
-                                <div class="blog-card-clean-meta">
-                                    {{ \Carbon\Carbon::parse($article['created_at'])->format('F j, Y') }}
-                                </div>
-                                <h3 class="blog-card-clean-title">
-                                    <a href="{{ route('blog.show', $article['slug']) }}">{{ $article['title'] }}</a>
-                                </h3>
-                                <p class="blog-card-clean-excerpt">
-                                    {{ $article['excerpt'] }}
-                                </p>
-                                <a href="{{ route('blog.show', $article['slug']) }}" class="blog-card-clean-link">
-                                    Read more <span class="arrow-dot"><i class="fas fa-arrow-right"></i></span>
-                                </a>
-                            </article>
-                        @endforeach
-                    </div>
-                    
-                    <!-- Clean Minimalist Pagination (Syed Balkhi style) -->
-                    <div class="blog-pagination-clean">
-                        @if($articles->currentPage() > 1)
-                            <a href="{{ $articles->previousPageUrl() }}" class="next-btn">Previous</a>
-                        @endif
-                        @for($page = 1; $page <= $articles->lastPage(); $page++)
-                            @if($page === $articles->currentPage())
-                                <span class="current" aria-current="page">{{ $page }}</span>
-                            @else
-                                <a href="{{ $articles->url($page) }}">{{ $page }}</a>
-                            @endif
-                        @endfor
-                        @if($articles->hasMorePages())
-                            <a href="{{ $articles->nextPageUrl() }}" class="next-btn">Next</a>
-                        @endif
-                    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 40px 28px">
+        @foreach(($articles->currentPage() === 1 ? $rest : $articles) as $article)
+        <a class="row" href="{{ route('blog.show', $article['slug']) }}" style="color: #17231C; text-decoration: none; display: flex; flex-direction: column; min-width: 0">
+            <div style="background: #EEF2EC; aspect-ratio: 16 / 10; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                @if(!empty($article['image']))
+                    <img src="{{ $article['image'] }}" alt="{{ $article['title'] }}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
                 @else
-                    <div style="text-align: center; padding: 4rem 0;">
-                        <i class="fas fa-search" style="font-size: 3rem; color: var(--text-muted); margin-bottom: 1.5rem;"></i>
-                        <h3>No articles found in this category</h3>
-                        <p style="color: var(--text-muted); margin-top: 0.5rem;">Check back soon for new guides and articles.</p>
-                        <a href="{{ route('blog.index') }}" class="btn btn-primary" style="margin-top: 1.5rem;">View All Articles</a>
+                    <div style="padding: 20px; width: 65%;">
+                        <svg viewBox="0 0 200 156" role="img" aria-label="{{ $article['category'] ?? 'Dental article' }}" style="display: block; width: 100%;" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><rect x="36" y="26" width="128" height="112" rx="8" fill="#fff"/><path d="M36 54H164M66 16V36M134 16V36" stroke-linecap="round"/><rect x="50" y="66" width="13" height="13" rx="3" fill="#C8B18F"/><rect x="71" y="66" width="13" height="13" rx="3" fill="#C8B18F"/><rect x="92" y="66" width="13" height="13" rx="3" fill="#C8B18F"/></svg>
                     </div>
                 @endif
-
-                <!-- Dark Premium CTA Banner -->
-                <div class="blog-cta-banner">
-                    <div class="blog-cta-content">
-                        <h2>Looking for a Perfect Smile?</h2>
-                        <p>Book a consultation with our experienced dental specialists and discover customized treatments for you and your family.</p>
-                        <a href="{{ url('/') }}#contact" class="blog-cta-btn">GET IN TOUCH</a>
-                    </div>
-                </div>
             </div>
-        </section>
-    </main>
+            <p style="margin: 18px 0 0; font-size: 15px; color: #4C5A51">{{ $article['category'] ?? 'Dental Care' }}</p>
+            <h3 style="margin: 6px 0 0; font-size: 22px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.3">{{ $article['title'] }}</h3>
+            <p style="margin: 8px 0 0; font-size: 16px; line-height: 1.55; color: #4C5A51">{{ $article['excerpt'] }}</p>
+        </a>
+        @endforeach
+    </div>
 
-    <!-- Premium Footer -->
-    <footer id="contact">
-        <div class="container">
-            <div class="footer-grid">
-                <!-- Brand Column -->
-                <div class="footer-brand">
-                    <a href="{{ url('/') }}" class="footer-logo">FamilyDentalCare</a>
-                    <p>Experience premium dental care in a comfortable environment. Your smile is our top priority.</p>
-                </div>
-                
-                <!-- Quick Links Column -->
-                <div class="footer-col">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="{{ url('/') }}">Home</a></li>
-                        <li><a href="{{ url('/services') }}">Services Hub</a></li>
-                        <li><a href="{{ url('/services') }}#doctor-bio">Dr. Farhana (BDS)</a></li>
-                        <li><a href="{{ url('/blog') }}">Dental Blog</a></li>
-                    </ul>
-                </div>
+    @if($articles->lastPage() > 1)
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; padding-top: 16px">
+        @if($articles->currentPage() > 1)
+            <a href="{{ $articles->previousPageUrl() }}" style="text-decoration: none; font-size: 15px; font-weight: 500; padding: 9px 18px; border-radius: 3px; border: 1px solid #C9D2CA; color: #17231C">Previous</a>
+        @endif
+        @for($page = 1; $page <= $articles->lastPage(); $page++)
+            <a href="{{ $articles->url($page) }}" style="text-decoration: none; font-size: 15px; font-weight: 500; padding: 9px 16px; border-radius: 3px; border: 1px solid {{ $page === $articles->currentPage() ? '#1E3B2E' : '#C9D2CA' }}; background: {{ $page === $articles->currentPage() ? '#1E3B2E' : '#ffffff' }}; color: {{ $page === $articles->currentPage() ? '#ffffff' : '#17231C' }}">{{ $page }}</a>
+        @endfor
+        @if($articles->hasMorePages())
+            <a href="{{ $articles->nextPageUrl() }}" style="text-decoration: none; font-size: 15px; font-weight: 500; padding: 9px 18px; border-radius: 3px; border: 1px solid #C9D2CA; color: #17231C">Next</a>
+        @endif
+    </div>
+    @endif
+@else
+    <p style="margin: 0; font-size: 18px; color: #4C5A51">No articles found in this category.</p>
+@endif
 
-                <!-- Services Column -->
-                <div class="footer-col">
-                    <h4>Treatment Pillars</h4>
-                    <ul>
-                        <li><a href="{{ url('/services') }}#aligners">Invisible Aligners</a></li>
-                        <li><a href="{{ url('/services') }}#implants">Dental Implants</a></li>
-                        <li><a href="{{ url('/services') }}#root-canal">Single-Sitting RCT</a></li>
-                        <li><a href="{{ url('/services') }}#root-canal">Ultrasonic Scaling</a></li>
-                    </ul>
-                </div>
-
-                <!-- Contact Column -->
-                <div class="footer-col">
-                    <h4>Contact & Hours</h4>
-                    <div class="footer-contact-item">
-                        <span><i class="fas fa-map-marker-alt"></i></span>
-                        <span>Kanjippuzha Pallimukk, Changankulangara Kambisseri Road, Vallikunnam, Kerala 690501</span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <span><i class="fas fa-phone-alt"></i></span>
-                        <span><a href="tel:+917012761098" style="color: inherit; text-decoration: none;">+91 70127 61098</a></span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <span><i class="far fa-clock"></i></span>
-                        <span>Mon - Sat: 9:00 AM - 6:30 PM<br>Sunday: Closed</span>
-                    </div>
-                </div>
-            </div>
-            
-            @include('partials.catchment-footer')
-
-            <div class="footer-bottom">
-                <p>&copy; {{ date('Y') }} FamilyDentalCare. All rights reserved. Designed for Excellence.</p>
-            </div>
-        </div>
-    </footer>
-
-
-    <script src="{{ asset('js/site-navigation.js') }}?v={{ filemtime(public_path('js/site-navigation.js')) }}" defer></script>
+</div>
+</section>
+<div id="visit"><div data-component="Enquire" data-topic="Clear aligners"></div></div>
+</main>
+@include('partials.brand-footer')
+</div>
+<script src="{{ asset('js/site/vendor/htm-preact.js') }}"></script>
+<script src="{{ asset('js/site/site.js') }}"></script>
+<script src="{{ asset('js/site/components/Enquire.js') }}"></script>
+<script src="{{ asset('js/site/main.js') }}"></script>
 </body>
 </html>

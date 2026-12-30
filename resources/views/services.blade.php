@@ -1,187 +1,50 @@
-<!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Cosmetic & Implant Dental Care | FamilyDentalCare</title>
-    <meta name="description"
-        content="Smile Corrections, Dental Veneers, Clear Aligners and Dental Implants with Dr. Farhana (BDS), serving Kayamkulam, Oachira and Karunagappally.">
-    <meta name="keywords"
-        content="dental clinic in Vallikunnam, invisible aligners in Vallikunnam, dental implants in Vallikunnam, root canal treatment in Vallikunnam, dentist near me Kanjippuzha, Dr Farhana dentist Vallikunnam, best dental clinic Kambisseri, teeth aligners Alappuzha, emergency toothache Kayamkulam">
-
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://familydentalcare.in/services">
-
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}?v={{ filemtime(public_path('css/style.css')) }}">
-    <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
-
-    @include('partials.dentist-schema')
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Root Canal, Crowns, Wisdom Teeth and Family Dentistry | Family Dental Clinic</title>
+<meta name="description" content="Complete dental care for adults and children, from check-ups to root canals.">
+<link rel="canonical" href="https://familydentalcare.in/treatments">
+<meta property="og:title" content="Root Canal, Crowns, Wisdom Teeth and Family Dentistry | Family Dental Clinic">
+<meta property="og:description" content="Complete dental care for adults and children, from check-ups to root canals.">
+<meta property="og:url" content="https://familydentalcare.in/treatments">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ url('/share-image.png') }}">
+@include('partials.brand-head-icons')
+@include('partials.dentist-schema')
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300..700&amp;family=Anek+Malayalam:wght@400..500&amp;display=swap">
+<link rel="stylesheet" href="{{ asset('css/site.css') }}">
 </head>
-
-<body class="wireframe-page">
-
-    <!-- Header Navigation -->
-    @include('partials.site-navigation')
-
-    <main style="padding-top: 6rem;">
-
-        <!-- Services Hero Banner -->
-        <section style="background: linear-gradient(180deg, #f0fdfa 0%, #ffffff 100%); padding: 4rem 0 3rem;">
-            <div class="container text-center" style="max-width: 900px; text-align: center; margin: 0 auto;">
-                <div class="location-badge" style="margin-bottom: 1.25rem;">
-                    <i class="fas fa-map-marker-alt"></i> Serving Kayamkulam, Oachira & Karunagappally
-                </div>
-                <h1 style="font-size: 3.25rem; font-weight: 800; color: var(--text-dark); line-height: 1.2; margin-bottom: 1.25rem;">
-                    Smile Corrections & Dental Veneers <br><span class="serif-italic" style="color: var(--primary);">Clear Aligners & Dental Implants</span>
-                </h1>
-                <p style="font-size: 1.2rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 2rem;">
-                    Explore Smile Corrections, Dental Veneers, Clear Aligners and Dental Implants with <strong>Dr. Farhana (BDS)</strong>. Welcoming patients from Kayamkulam and Oachira for personalised cosmetic, implant and family dental care.
-                </p>
-
-                <!-- Camp Offer Banner -->
-                <div id="services-community-offer" class="camp-offer-banner">
-                    <div class="services-offer-content">
-                        <span class="camp-offer-tag">COMMUNITY OFFER</span>
-                        <span class="services-offer-code" style="font-weight: 700; color: #92400e;">Code: FD-CAMP15</span>
-                        <span style="color: #78350f;">— 15% OFF Ultrasonic Scaling & Free Oral Screening</span>
-                    </div>
-                    <a href="https://wa.me/917012761098?text=Hello%20Dr.%20Farhana,%20I%20would%20like%20to%20claim%20the%20FD-CAMP15%20screening%20offer." target="_blank" class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.9rem;">
-                        Claim via WhatsApp
-                    </a>
-                </div>
-
-                <div class="hero-actions" style="justify-content: center; margin-top: 1.5rem;">
-                    <a href="tel:+917012761098" class="btn btn-primary">
-                        <i class="fas fa-phone-alt"></i> Call +91 70127 61098
-                    </a>
-                    <a href="https://wa.me/917012761098?text=Hello%20Dr.%20Farhana,%20I%20would%20like%20to%20book%20a%20consultation%20at%20Family%20Dental%20Clinic." target="_blank" class="btn btn-outline">
-                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Bilingual Malayalam Key Info Snippet -->
-        <section class="container">
-            <div class="malayalam-snippet-card">
-                <div class="malayalam-snippet-content">
-                    <span class="malayalam-snippet-badge">
-                        <i class="fas fa-language"></i> പ്രാദേശിക സേവനം • മലയാളം
-                    </span>
-                    <h3 class="malayalam-snippet-title">ഫാമിലി ഡെന്റൽ ക്ലിനിക്ക്, കാഞ്ഞിപ്പുഴ പള്ളിമുക്ക്</h3>
-                    <p class="malayalam-snippet-text">
-                        വള്ളിക്കുന്നം, കമ്പിശ്ശേരി, കായംകുളം പരിസരവാസികൾക്ക് ഏറ്റവും വിശ്വസനീയവും വേദനാരഹിതവുമായ അത്യാധുനിക ദന്തചികിത്സ. അടിയന്തിര പല്ലുവേദനയ്ക്കും ഇംപ്ലാന്റ്, കമ്പിയിടാത്ത ഇൻവിസിബിൾ അലൈനർ ചികിത്സകൾക്കും ഡോ. ഫർഹാനയുടെ നേരിട്ടുള്ള പരിശോധന.
-                    </p>
-                    <div class="malayalam-snippet-timing">
-                        <span><i class="far fa-clock"></i> തിങ്കൾ - ശനി: 9:00 AM - 6:30 PM</span>
-                        <span><i class="fas fa-calendar-times"></i> ഞായർ: അവധി (Emergency On-Call)</span>
-                        <span><i class="fas fa-map-marker-alt"></i> കാഞ്ഞിപ്പുഴ പള്ളിമുക്ക്, വള്ളിക്കുന്നം</span>
-                    </div>
-                </div>
-                <div class="malayalam-snippet-actions">
-                    <a href="https://wa.me/917012761098?text=ഹലോ%20ഡോക്ടർ,%20എനിക്ക്%20ചികിത്സയെക്കുറിച്ച്%20കൂടുതൽ%20അറിയണം." target="_blank" class="btn-malayalam-whatsapp">
-                        <i class="fab fa-whatsapp"></i> മലയാളത്തിൽ ചാറ്റ് ചെയ്യാം
-                    </a>
-                    <a href="tel:+917012761098" class="btn-malayalam-call">
-                        <i class="fas fa-phone-alt"></i> വിളിക്കുക
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        @include('partials.flagship-services')
-
-        @include('partials.treatment-pillars')
-
-        @include('partials.comprehensive-care')
-
-        @include('partials.doctor-authority')
-
-        @include('partials.smile-gallery')
-
-        @include('partials.regional-directions')
-
-        @include('partials.smile-faq')
-
-
-
-
-
-        <!-- Location Map Section -->
-        <section class="map-section" id="location" style="padding: 4rem 0;">
-            <div class="container">
-                <div class="map-header">
-                    <h2>Visit Our Dental Center</h2>
-                    <p>Conveniently accessible from Vallikunnam, Kambisseri, and Kayamkulam</p>
-                </div>
-                <div class="map-container">
-                    <iframe title="FamilyDentalCare clinic location" src="{{ config('clinic.google_maps_embed_url') ?: 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d256.78998224619914!2d76.56302916854486!3d9.121021269878673!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b061b264a857cef%3A0x1008df66628f1f3a!2sFamily%20Dental%20Care%2C%20Kanjippuzha!5e1!3m2!1sen!2sus!4v1793598313647!5m2!1sen!2sus' }}"
-                        width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer id="contact">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="{{ url('/') }}" class="footer-logo">FamilyDentalCare</a>
-                    <p>Cosmetic, implant and family dental care with Dr. Farhana (BDS), welcoming patients from Kayamkulam, Oachira and Karunagappally.</p>
-                </div>
-
-                <div class="footer-col">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="{{ url('/') }}">Home</a></li>
-                        <li><a href="{{ url('/services') }}">Services Hub</a></li>
-                        <li><a href="{{ url('/blog') }}">Dental Blog</a></li>
-                        <li><a href="{{ url('/') }}#about">About Dr. Farhana</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h4>Treatment Pillars</h4>
-                    <ul>
-                        <li><a href="{{ url('/services') }}#aligners">Invisible Aligners</a></li>
-                        <li><a href="{{ url('/services') }}#implants">Permanent Implants</a></li>
-                        <li><a href="{{ url('/services') }}#root-canal">Single-Sitting RCT</a></li>
-                        <li><a href="{{ url('/services') }}#root-canal">Ultrasonic Scaling</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h4>Contact & Hours</h4>
-                    <div class="footer-contact-item">
-                        <span><i class="fas fa-map-marker-alt"></i></span>
-                        <span>Kanjippuzha Pallimukk, Changankulangara Kambisseri Road, Vallikunnam, Kerala 690501</span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <span><i class="fas fa-phone-alt"></i></span>
-                        <span><a href="tel:+917012761098" style="color: inherit; text-decoration: none;">+91 70127 61098</a></span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <span><i class="far fa-clock"></i></span>
-                        <span>Mon - Sat: 9:00 AM - 6:30 PM<br>Sunday: Emergency On-Call</span>
-                    </div>
-                </div>
-            </div>
-
-            @include('partials.catchment-footer')
-
-            <div class="footer-bottom">
-                <p>&copy; {{ date('Y') }} FamilyDentalCare, Kanjippuzha. All rights reserved. Registered with Kerala Dental Council.</p>
-            </div>
-        </div>
-    </footer>
-
-
-    <script src="{{ asset('js/site-navigation.js') }}?v={{ filemtime(public_path('js/site-navigation.js')) }}" defer></script>
+<body>
+<div style="font-family: 'Albert Sans', 'Anek Malayalam', sans-serif; background: #ffffff; color: #17231C">
+@include('partials.brand-navigation')
+<main>
+<section style="display: flex; flex-wrap: wrap; background: #ffffff">
+<div class="hero-copy" style="flex: 1 1 460px; min-width: 0; box-sizing: border-box; padding: clamp(48px, 7vw, 104px) clamp(22px, 5vw, 72px); display: flex; flex-direction: column; justify-content: center; gap: 28px">
+<h1 style="margin: 0; font-size: clamp(40px, 4.7vw, 68px); line-height: 1.04; font-weight: 400; letter-spacing: -0.035em; text-wrap: balance">General dentistry</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #4C5A51; max-width: 36ch">Complete dental care for adults and children, from check-ups to root canals.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; padding-top: 8px"><a href="#visit" style="align-self: flex-start; background: #1E3B2E; color: #ffffff; text-decoration: none; font-size: 17px; font-weight: 500; padding: 17px 28px; border-radius: 3px">Book a visit</a></div>
+</div>
+<div class="hero-media" style="flex: 1 1 460px; min-width: 0; position: relative; height: clamp(440px, 57vw, 740px)"><img src="{{ asset('images/clinic/treatment-room.jpg') }}" alt="The treatment room and dental chair" style="display: block; object-fit: cover; position: absolute; inset: 0; width: 100%; height: 100%; object-position: center; border-top-left-radius: clamp(80px, 15vw, 200px)"></div>
+</section>
+<section style="background: #ffffff; color: #17231C; box-sizing: border-box; padding: clamp(42px, 9vw, 136px) clamp(22px, 5vw, 72px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div><article style="border-top: 1px solid #C9D2CA; padding: 24px 0; display: flex; flex-wrap: wrap; gap: 8px 48px"><h2 style="margin: 0; flex: 1 1 340px; font-size: clamp(20px, 1.8vw, 24px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.25">Root canal</h2><p style="margin: 0; flex: 1 1 340px; font-size: 16px; line-height: 1.6; color: #4C5A51">Treats infection inside a tooth and helps you keep it. Done under local anaesthesia, often in a single visit.</p></article><article style="border-top: 1px solid #C9D2CA; padding: 24px 0; display: flex; flex-wrap: wrap; gap: 8px 48px"><h2 style="margin: 0; flex: 1 1 340px; font-size: clamp(20px, 1.8vw, 24px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.25">Wisdom teeth</h2><p style="margin: 0; flex: 1 1 340px; font-size: 16px; line-height: 1.6; color: #4C5A51">Removal of wisdom teeth that are stuck, infected or pressing on others.</p></article><article style="border-top: 1px solid #C9D2CA; padding: 24px 0; display: flex; flex-wrap: wrap; gap: 8px 48px"><h2 style="margin: 0; flex: 1 1 340px; font-size: clamp(20px, 1.8vw, 24px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.25">Crowns</h2><p style="margin: 0; flex: 1 1 340px; font-size: 16px; line-height: 1.6; color: #4C5A51">A zirconia cover for a tooth that is cracked, heavily filled or root-treated.</p></article><article style="border-top: 1px solid #C9D2CA; padding: 24px 0; display: flex; flex-wrap: wrap; gap: 8px 48px"><h2 style="margin: 0; flex: 1 1 340px; font-size: clamp(20px, 1.8vw, 24px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.25">Cleaning and gum care</h2><p style="margin: 0; flex: 1 1 340px; font-size: 16px; line-height: 1.6; color: #4C5A51">Removes tartar and treats bleeding gums. We can numb sensitive teeth first.</p></article><article style="border-top: 1px solid #C9D2CA; padding: 24px 0; display: flex; flex-wrap: wrap; gap: 8px 48px"><h2 style="margin: 0; flex: 1 1 340px; font-size: clamp(20px, 1.8vw, 24px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.25">Whitening</h2><p style="margin: 0; flex: 1 1 340px; font-size: 16px; line-height: 1.6; color: #4C5A51">Lightens natural teeth. Crowns and fillings keep their colour, and some people feel sensitivity afterwards.</p></article><article style="border-top: 1px solid #C9D2CA; padding: 24px 0; display: flex; flex-wrap: wrap; gap: 8px 48px"><h2 style="margin: 0; flex: 1 1 340px; font-size: clamp(20px, 1.8vw, 24px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.25">Children</h2><p style="margin: 0; flex: 1 1 340px; font-size: 16px; line-height: 1.6; color: #4C5A51">Check-ups, fluoride and fillings, at your child’s pace.</p></article></div><div style="background: #EEF2EC; padding: clamp(24px, 3.5vw, 40px)"><div style="display: flex; flex-wrap: wrap; gap: 12px 48px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0"><h2 style="margin: 0; font-size: 22px; font-weight: 400; letter-spacing: -0.02em; line-height: 1.25">In pain, or swollen?</h2></div>
+<div style="flex: 1.5 1 460px; min-width: 0"><p style="margin: 0; font-size: 16px; line-height: 1.6">Call <a href="tel:+917012761098" style="color: #1E3B2E; font-weight: 500">70127 61098</a> instead of writing. If you have trouble breathing or swallowing, go straight to a hospital emergency department.</p></div>
+</div></div>
+</div>
+</section>
+<div id="visit"><div data-component="Enquire" data-topic="Tooth pain"></div></div>
+</main>
+@include('partials.brand-footer')
+</div>
+<script src="{{ asset('js/site/vendor/htm-preact.js') }}"></script>
+<script src="{{ asset('js/site/site.js') }}"></script>
+<script src="{{ asset('js/site/components/Enquire.js') }}"></script>
+<script src="{{ asset('js/site/main.js') }}"></script>
 </body>
-
 </html>

@@ -2900,3 +2900,32 @@ footer {
 .review-carousel.is-ready .review-carousel-controls { visibility: visible; }
 @media (max-width: 767px) { .review-carousel-track .google-review-card { width: 310px; } }
 @media (max-width: 480px) { .review-carousel-track .google-review-card { width: min(290px, calc(100vw - 80px)); padding: 1.5rem 1rem; } }
+
+
+/* Mobile Auto-Sliding Announcement Bar */
+@keyframes utilitySlideIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    .utility-bar {
+        padding: 0.45rem 0;
+    }
+    .utility-inner {
+        justify-content: center;
+        text-align: center;
+        min-height: 24px;
+    }
+    .utility-bar .utility-slide {
+        display: none;
+        font-size: 0.74rem;
+        line-height: 1.4;
+        white-space: normal;
+        max-width: 100%;
+    }
+    .utility-bar .utility-slide.is-active {
+        display: block;
+        animation: utilitySlideIn 0.35s ease;
+    }
+}

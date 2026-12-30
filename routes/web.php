@@ -16,9 +16,17 @@ Route::get('/home-1', function () {
     return view('home-1', compact('latestArticles'));
 });
 
-Route::get('/services', function () {
+Route::get('/treatments', function () {
     return view('services');
-})->name('services');
+})->name('treatments');
+Route::redirect('/services', '/treatments', 301)->name('services');
+Route::view('/clear-aligners', 'pages.clear-aligners')->name('clear-aligners');
+Route::view('/implants', 'pages.implants')->name('implants');
+Route::view('/veneers', 'pages.veneers')->name('veneers');
+Route::view('/visit-us', 'pages.visit-us')->name('visit-us');
+Route::view('/contact', 'pages.visit-us')->name('contact');
+Route::view('/visiting-kerala', 'pages.visiting-kerala')->name('visiting-kerala');
+Route::view('/living-abroad', 'pages.living-abroad')->name('living-abroad');
 
 Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
 Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.show');

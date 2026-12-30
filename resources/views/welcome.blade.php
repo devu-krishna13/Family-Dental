@@ -1,312 +1,119 @@
-<!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Smile Corrections, Veneers, Aligners & Implants | FamilyDentalCare</title>
-    <meta name="description"
-        content="Explore Smile Corrections, Dental Veneers, Clear Aligners and Dental Implants with Dr. Farhana (BDS), serving Kayamkulam, Oachira and Karunagappally.">
-    <meta name="keywords"
-        content="dental clinic in Vallikunnam, dentist near me Kanjippuzha, best dental clinic Kambisseri, family dentist Kayamkulam, invisible aligners in Vallikunnam, dental implants in Vallikunnam, root canal treatment in Vallikunnam, Dr Farhana dentist Vallikunnam, female dentist in Vallikunnam">
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://familydentalcare.in/">
-
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}?v={{ filemtime(public_path('css/style.css')) }}">
-    <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
-
-    @include('partials.dentist-schema')
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clear Aligners, Implants and Veneers in Alappuzha | Family Dental Clinic</title>
+<meta name="description" content="Clear aligners, implants and veneers, with a clear plan before you start.">
+<link rel="canonical" href="https://familydentalcare.in/">
+<meta property="og:title" content="Clear Aligners, Implants and Veneers in Alappuzha | Family Dental Clinic">
+<meta property="og:description" content="Clear aligners, implants and veneers, with a clear plan before you start.">
+<meta property="og:url" content="https://familydentalcare.in/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ url('/share-image.png') }}">
+@include('partials.brand-head-icons')
+@include('partials.dentist-schema')
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300..700&amp;family=Anek+Malayalam:wght@400..500&amp;display=swap">
+<link rel="stylesheet" href="{{ asset('css/site.css') }}">
 </head>
-
-<body class="home-page wireframe-page">
-
-    <!-- Header Navigation -->
-    @include('partials.site-navigation')
-
-    <main>
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="container hero-inner">
-                <div class="hero-content">
-                    <div class="location-badge">
-                        <i class="fas fa-map-marker-alt"></i> Premier Cosmetic & Implant Dental Center • Serving Oachira, Kayamkulam & Surrounding Areas
-                    </div>
-                    <h1>Advanced Smile Corrections, Dental Veneers, <span class="serif-italic" style="color: var(--primary);">Clear Aligners & Dental Implants</span></h1>
-                    <p>Experience precision digital dentistry, natural-looking porcelain veneers, discreet teeth straightening and long-term tooth replacement—combining modern techniques focused on your comfort with transparent pricing, just minutes from Oachira and Kayamkulam.</p>
-
-                    <div class="hero-actions">
-                        <a href="#booking" class="btn btn-primary"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Book Free Smile Assessment</a>
-                        <a href="https://wa.me/917012761098?text=Hello%20FamilyDentalCare%2C%20I%20would%20like%20a%20free%20smile%20assessment." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp: +91 70127 61098</a>
-                    </div>
+<body>
+<div style="font-family: 'Albert Sans', 'Anek Malayalam', sans-serif; background: #ffffff; color: #17231C">
+@include('partials.brand-navigation')
+<main>
+<section style="display: flex; flex-wrap: wrap; background: #ffffff">
+<div class="hero-copy" style="flex: 1 1 460px; min-width: 0; box-sizing: border-box; padding: clamp(48px, 7vw, 104px) clamp(22px, 5vw, 72px); display: flex; flex-direction: column; justify-content: center; gap: 28px">
+<h1 style="margin: 0; font-size: clamp(40px, 4.7vw, 68px); line-height: 1.04; font-weight: 400; letter-spacing: -0.035em; text-wrap: balance">Straight teeth,<br>without the braces</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #4C5A51; max-width: 36ch">Clear aligners, implants and veneers, with a clear plan before you start.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; padding-top: 8px"><a href="#visit" style="align-self: flex-start; background: #1E3B2E; color: #ffffff; text-decoration: none; font-size: 17px; font-weight: 500; padding: 17px 28px; border-radius: 3px">Book a visit</a><a href="{{ url('/clear-aligners') }}" style="align-self: flex-start; color: #1E3B2E; font-size: 17px; font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px; padding: 12px 0">See clear aligners</a></div>
+</div>
+<div class="hero-media" style="flex: 1 1 460px; min-width: 0; position: relative; height: clamp(440px, 57vw, 740px)"><img src="{{ asset('images/clinic/waiting-room.jpg') }}" alt="The waiting room, with a long green bench, warm lighting and a white table" style="display: block; object-fit: cover; position: absolute; inset: 0; width: 100%; height: 100%; object-position: 62% center; border-top-left-radius: clamp(80px, 15vw, 200px)"></div>
+</section>
+<section style="background: #ffffff; color: #17231C; box-sizing: border-box; padding: clamp(42px, 9vw, 136px) clamp(22px, 5vw, 72px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.3vw, 44px); line-height: 1.14; font-weight: 400; letter-spacing: -0.025em; text-wrap: balance">What we do</h2><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(22%, min(46%, calc((640px - 100%) * 999))), 1fr)); gap: 36px clamp(14px, 2vw, 28px)"><a class="row" href="{{ url('/clear-aligners') }}" style="color: #17231C; text-decoration: none; display: flex; flex-direction: column; min-width: 0"><div style="background: #EEF2EC; padding: clamp(10px, 1.6vw, 24px)"><svg viewBox="0 0 200 156" role="img" aria-label="Drawing of teeth inside a clear aligner" style="display: block; width: 100%" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><g transform="translate(-4.8 16) scale(.79)"><g stroke="#1E3B2E" stroke-width="15.5" stroke-linejoin="round"><path transform="translate(48.0 69.0)" d="M15.0 0.0L14.9 7.3L14.5 11.4L13.9 14.8L13.0 17.5L11.9 19.8L10.5 21.7L8.9 23.1L6.9 24.2L4.4 24.8L0.0 25.0L-4.4 24.8L-6.9 24.2L-8.9 23.1L-10.5 21.7L-11.9 19.8L-13.0 17.5L-13.9 14.8L-14.5 11.4L-14.9 7.3L-15.0 0.0L-14.9 -7.3L-14.5 -11.4L-13.9 -14.8L-13.0 -17.5L-11.9 -19.8L-10.5 -21.7L-8.9 -23.1L-6.9 -24.2L-4.4 -24.8L-0.0 -25.0L4.4 -24.8L6.9 -24.2L8.9 -23.1L10.5 -21.7L11.9 -19.8L13.0 -17.5L13.9 -14.8L14.5 -11.4L14.9 -7.3Z"></path><path transform="translate(79.5 70.5)" d="M14.5 0.0L14.4 7.7L14.0 12.1L13.4 15.7L12.6 18.6L11.5 21.0L10.2 23.0L8.6 24.5L6.6 25.6L4.2 26.3L0.0 26.5L-4.2 26.3L-6.6 25.6L-8.6 24.5L-10.2 23.0L-11.5 21.0L-12.6 18.6L-13.4 15.7L-14.0 12.1L-14.4 7.7L-14.5 0.0L-14.4 -7.7L-14.0 -12.1L-13.4 -15.7L-12.6 -18.6L-11.5 -21.0L-10.2 -23.0L-8.6 -24.5L-6.6 -25.6L-4.2 -26.3L-0.0 -26.5L4.2 -26.3L6.6 -25.6L8.6 -24.5L10.2 -23.0L11.5 -21.0L12.6 -18.6L13.4 -15.7L14.0 -12.1L14.4 -7.7Z"></path><path transform="translate(114.0 76.0)" d="M18.0 0.0L17.9 9.3L17.4 14.6L16.7 18.9L15.6 22.5L14.3 25.4L12.6 27.8L10.6 29.6L8.2 30.9L5.2 31.7L0.0 32.0L-5.2 31.7L-8.2 30.9L-10.6 29.6L-12.6 27.8L-14.3 25.4L-15.6 22.5L-16.7 18.9L-17.4 14.6L-17.9 9.3L-18.0 0.0L-17.9 -9.3L-17.4 -14.6L-16.7 -18.9L-15.6 -22.5L-14.3 -25.4L-12.6 -27.8L-10.6 -29.6L-8.2 -30.9L-5.2 -31.7L-0.0 -32.0L5.2 -31.7L8.2 -30.9L10.6 -29.6L12.6 -27.8L14.3 -25.4L15.6 -22.5L16.7 -18.9L17.4 -14.6L17.9 -9.3Z"></path><path transform="translate(152.0 76.0)" d="M18.0 0.0L17.9 9.3L17.4 14.6L16.7 18.9L15.6 22.5L14.3 25.4L12.6 27.8L10.6 29.6L8.2 30.9L5.2 31.7L0.0 32.0L-5.2 31.7L-8.2 30.9L-10.6 29.6L-12.6 27.8L-14.3 25.4L-15.6 22.5L-16.7 18.9L-17.4 14.6L-17.9 9.3L-18.0 0.0L-17.9 -9.3L-17.4 -14.6L-16.7 -18.9L-15.6 -22.5L-14.3 -25.4L-12.6 -27.8L-10.6 -29.6L-8.2 -30.9L-5.2 -31.7L-0.0 -32.0L5.2 -31.7L8.2 -30.9L10.6 -29.6L12.6 -27.8L14.3 -25.4L15.6 -22.5L16.7 -18.9L17.4 -14.6L17.9 -9.3Z"></path><path transform="translate(186.5 70.5)" d="M14.5 0.0L14.4 7.7L14.0 12.1L13.4 15.7L12.6 18.6L11.5 21.0L10.2 23.0L8.6 24.5L6.6 25.6L4.2 26.3L0.0 26.5L-4.2 26.3L-6.6 25.6L-8.6 24.5L-10.2 23.0L-11.5 21.0L-12.6 18.6L-13.4 15.7L-14.0 12.1L-14.4 7.7L-14.5 0.0L-14.4 -7.7L-14.0 -12.1L-13.4 -15.7L-12.6 -18.6L-11.5 -21.0L-10.2 -23.0L-8.6 -24.5L-6.6 -25.6L-4.2 -26.3L-0.0 -26.5L4.2 -26.3L6.6 -25.6L8.6 -24.5L10.2 -23.0L11.5 -21.0L12.6 -18.6L13.4 -15.7L14.0 -12.1L14.4 -7.7Z"></path><path transform="translate(218.0 69.0)" d="M15.0 0.0L14.9 7.3L14.5 11.4L13.9 14.8L13.0 17.5L11.9 19.8L10.5 21.7L8.9 23.1L6.9 24.2L4.4 24.8L0.0 25.0L-4.4 24.8L-6.9 24.2L-8.9 23.1L-10.5 21.7L-11.9 19.8L-13.0 17.5L-13.9 14.8L-14.5 11.4L-14.9 7.3L-15.0 0.0L-14.9 -7.3L-14.5 -11.4L-13.9 -14.8L-13.0 -17.5L-11.9 -19.8L-10.5 -21.7L-8.9 -23.1L-6.9 -24.2L-4.4 -24.8L-0.0 -25.0L4.4 -24.8L6.9 -24.2L8.9 -23.1L10.5 -21.7L11.9 -19.8L13.0 -17.5L13.9 -14.8L14.5 -11.4L14.9 -7.3Z"></path></g><g stroke="#DCCDB4" stroke-width="12" fill="#DCCDB4" stroke-linejoin="round"><path transform="translate(48.0 69.0)" d="M15.0 0.0L14.9 7.3L14.5 11.4L13.9 14.8L13.0 17.5L11.9 19.8L10.5 21.7L8.9 23.1L6.9 24.2L4.4 24.8L0.0 25.0L-4.4 24.8L-6.9 24.2L-8.9 23.1L-10.5 21.7L-11.9 19.8L-13.0 17.5L-13.9 14.8L-14.5 11.4L-14.9 7.3L-15.0 0.0L-14.9 -7.3L-14.5 -11.4L-13.9 -14.8L-13.0 -17.5L-11.9 -19.8L-10.5 -21.7L-8.9 -23.1L-6.9 -24.2L-4.4 -24.8L-0.0 -25.0L4.4 -24.8L6.9 -24.2L8.9 -23.1L10.5 -21.7L11.9 -19.8L13.0 -17.5L13.9 -14.8L14.5 -11.4L14.9 -7.3Z"></path><path transform="translate(79.5 70.5)" d="M14.5 0.0L14.4 7.7L14.0 12.1L13.4 15.7L12.6 18.6L11.5 21.0L10.2 23.0L8.6 24.5L6.6 25.6L4.2 26.3L0.0 26.5L-4.2 26.3L-6.6 25.6L-8.6 24.5L-10.2 23.0L-11.5 21.0L-12.6 18.6L-13.4 15.7L-14.0 12.1L-14.4 7.7L-14.5 0.0L-14.4 -7.7L-14.0 -12.1L-13.4 -15.7L-12.6 -18.6L-11.5 -21.0L-10.2 -23.0L-8.6 -24.5L-6.6 -25.6L-4.2 -26.3L-0.0 -26.5L4.2 -26.3L6.6 -25.6L8.6 -24.5L10.2 -23.0L11.5 -21.0L12.6 -18.6L13.4 -15.7L14.0 -12.1L14.4 -7.7Z"></path><path transform="translate(114.0 76.0)" d="M18.0 0.0L17.9 9.3L17.4 14.6L16.7 18.9L15.6 22.5L14.3 25.4L12.6 27.8L10.6 29.6L8.2 30.9L5.2 31.7L0.0 32.0L-5.2 31.7L-8.2 30.9L-10.6 29.6L-12.6 27.8L-14.3 25.4L-15.6 22.5L-16.7 18.9L-17.4 14.6L-17.9 9.3L-18.0 0.0L-17.9 -9.3L-17.4 -14.6L-16.7 -18.9L-15.6 -22.5L-14.3 -25.4L-12.6 -27.8L-10.6 -29.6L-8.2 -30.9L-5.2 -31.7L-0.0 -32.0L5.2 -31.7L8.2 -30.9L10.6 -29.6L12.6 -27.8L14.3 -25.4L15.6 -22.5L16.7 -18.9L17.4 -14.6L17.9 -9.3Z"></path><path transform="translate(152.0 76.0)" d="M18.0 0.0L17.9 9.3L17.4 14.6L16.7 18.9L15.6 22.5L14.3 25.4L12.6 27.8L10.6 29.6L8.2 30.9L5.2 31.7L0.0 32.0L-5.2 31.7L-8.2 30.9L-10.6 29.6L-12.6 27.8L-14.3 25.4L-15.6 22.5L-16.7 18.9L-17.4 14.6L-17.9 9.3L-18.0 0.0L-17.9 -9.3L-17.4 -14.6L-16.7 -18.9L-15.6 -22.5L-14.3 -25.4L-12.6 -27.8L-10.6 -29.6L-8.2 -30.9L-5.2 -31.7L-0.0 -32.0L5.2 -31.7L8.2 -30.9L10.6 -29.6L12.6 -27.8L14.3 -25.4L15.6 -22.5L16.7 -18.9L17.4 -14.6L17.9 -9.3Z"></path><path transform="translate(186.5 70.5)" d="M14.5 0.0L14.4 7.7L14.0 12.1L13.4 15.7L12.6 18.6L11.5 21.0L10.2 23.0L8.6 24.5L6.6 25.6L4.2 26.3L0.0 26.5L-4.2 26.3L-6.6 25.6L-8.6 24.5L-10.2 23.0L-11.5 21.0L-12.6 18.6L-13.4 15.7L-14.0 12.1L-14.4 7.7L-14.5 0.0L-14.4 -7.7L-14.0 -12.1L-13.4 -15.7L-12.6 -18.6L-11.5 -21.0L-10.2 -23.0L-8.6 -24.5L-6.6 -25.6L-4.2 -26.3L-0.0 -26.5L4.2 -26.3L6.6 -25.6L8.6 -24.5L10.2 -23.0L11.5 -21.0L12.6 -18.6L13.4 -15.7L14.0 -12.1L14.4 -7.7Z"></path><path transform="translate(218.0 69.0)" d="M15.0 0.0L14.9 7.3L14.5 11.4L13.9 14.8L13.0 17.5L11.9 19.8L10.5 21.7L8.9 23.1L6.9 24.2L4.4 24.8L0.0 25.0L-4.4 24.8L-6.9 24.2L-8.9 23.1L-10.5 21.7L-11.9 19.8L-13.0 17.5L-13.9 14.8L-14.5 11.4L-14.9 7.3L-15.0 0.0L-14.9 -7.3L-14.5 -11.4L-13.9 -14.8L-13.0 -17.5L-11.9 -19.8L-10.5 -21.7L-8.9 -23.1L-6.9 -24.2L-4.4 -24.8L-0.0 -25.0L4.4 -24.8L6.9 -24.2L8.9 -23.1L10.5 -21.7L11.9 -19.8L13.0 -17.5L13.9 -14.8L14.5 -11.4L14.9 -7.3Z"></path></g><g fill="#fff"><path transform="translate(48.0 69.0)" d="M15.0 0.0L14.9 7.3L14.5 11.4L13.9 14.8L13.0 17.5L11.9 19.8L10.5 21.7L8.9 23.1L6.9 24.2L4.4 24.8L0.0 25.0L-4.4 24.8L-6.9 24.2L-8.9 23.1L-10.5 21.7L-11.9 19.8L-13.0 17.5L-13.9 14.8L-14.5 11.4L-14.9 7.3L-15.0 0.0L-14.9 -7.3L-14.5 -11.4L-13.9 -14.8L-13.0 -17.5L-11.9 -19.8L-10.5 -21.7L-8.9 -23.1L-6.9 -24.2L-4.4 -24.8L-0.0 -25.0L4.4 -24.8L6.9 -24.2L8.9 -23.1L10.5 -21.7L11.9 -19.8L13.0 -17.5L13.9 -14.8L14.5 -11.4L14.9 -7.3Z"></path><path transform="translate(79.5 70.5)" d="M14.5 0.0L14.4 7.7L14.0 12.1L13.4 15.7L12.6 18.6L11.5 21.0L10.2 23.0L8.6 24.5L6.6 25.6L4.2 26.3L0.0 26.5L-4.2 26.3L-6.6 25.6L-8.6 24.5L-10.2 23.0L-11.5 21.0L-12.6 18.6L-13.4 15.7L-14.0 12.1L-14.4 7.7L-14.5 0.0L-14.4 -7.7L-14.0 -12.1L-13.4 -15.7L-12.6 -18.6L-11.5 -21.0L-10.2 -23.0L-8.6 -24.5L-6.6 -25.6L-4.2 -26.3L-0.0 -26.5L4.2 -26.3L6.6 -25.6L8.6 -24.5L10.2 -23.0L11.5 -21.0L12.6 -18.6L13.4 -15.7L14.0 -12.1L14.4 -7.7Z"></path><path transform="translate(114.0 76.0)" d="M18.0 0.0L17.9 9.3L17.4 14.6L16.7 18.9L15.6 22.5L14.3 25.4L12.6 27.8L10.6 29.6L8.2 30.9L5.2 31.7L0.0 32.0L-5.2 31.7L-8.2 30.9L-10.6 29.6L-12.6 27.8L-14.3 25.4L-15.6 22.5L-16.7 18.9L-17.4 14.6L-17.9 9.3L-18.0 0.0L-17.9 -9.3L-17.4 -14.6L-16.7 -18.9L-15.6 -22.5L-14.3 -25.4L-12.6 -27.8L-10.6 -29.6L-8.2 -30.9L-5.2 -31.7L-0.0 -32.0L5.2 -31.7L8.2 -30.9L10.6 -29.6L12.6 -27.8L14.3 -25.4L15.6 -22.5L16.7 -18.9L17.4 -14.6L17.9 -9.3Z"></path><path transform="translate(152.0 76.0)" d="M18.0 0.0L17.9 9.3L17.4 14.6L16.7 18.9L15.6 22.5L14.3 25.4L12.6 27.8L10.6 29.6L8.2 30.9L5.2 31.7L0.0 32.0L-5.2 31.7L-8.2 30.9L-10.6 29.6L-12.6 27.8L-14.3 25.4L-15.6 22.5L-16.7 18.9L-17.4 14.6L-17.9 9.3L-18.0 0.0L-17.9 -9.3L-17.4 -14.6L-16.7 -18.9L-15.6 -22.5L-14.3 -25.4L-12.6 -27.8L-10.6 -29.6L-8.2 -30.9L-5.2 -31.7L-0.0 -32.0L5.2 -31.7L8.2 -30.9L10.6 -29.6L12.6 -27.8L14.3 -25.4L15.6 -22.5L16.7 -18.9L17.4 -14.6L17.9 -9.3Z"></path><path transform="translate(186.5 70.5)" d="M14.5 0.0L14.4 7.7L14.0 12.1L13.4 15.7L12.6 18.6L11.5 21.0L10.2 23.0L8.6 24.5L6.6 25.6L4.2 26.3L0.0 26.5L-4.2 26.3L-6.6 25.6L-8.6 24.5L-10.2 23.0L-11.5 21.0L-12.6 18.6L-13.4 15.7L-14.0 12.1L-14.4 7.7L-14.5 0.0L-14.4 -7.7L-14.0 -12.1L-13.4 -15.7L-12.6 -18.6L-11.5 -21.0L-10.2 -23.0L-8.6 -24.5L-6.6 -25.6L-4.2 -26.3L-0.0 -26.5L4.2 -26.3L6.6 -25.6L8.6 -24.5L10.2 -23.0L11.5 -21.0L12.6 -18.6L13.4 -15.7L14.0 -12.1L14.4 -7.7Z"></path><path transform="translate(218.0 69.0)" d="M15.0 0.0L14.9 7.3L14.5 11.4L13.9 14.8L13.0 17.5L11.9 19.8L10.5 21.7L8.9 23.1L6.9 24.2L4.4 24.8L0.0 25.0L-4.4 24.8L-6.9 24.2L-8.9 23.1L-10.5 21.7L-11.9 19.8L-13.0 17.5L-13.9 14.8L-14.5 11.4L-14.9 7.3L-15.0 0.0L-14.9 -7.3L-14.5 -11.4L-13.9 -14.8L-13.0 -17.5L-11.9 -19.8L-10.5 -21.7L-8.9 -23.1L-6.9 -24.2L-4.4 -24.8L-0.0 -25.0L4.4 -24.8L6.9 -24.2L8.9 -23.1L10.5 -21.7L11.9 -19.8L13.0 -17.5L13.9 -14.8L14.5 -11.4L14.9 -7.3Z"></path></g></g></svg></div><h3 style="margin: 20px 0 0; font-size: clamp(19px, 2vw, 25px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.2">Clear aligners</h3><p style="margin: 8px 0 0; font-size: clamp(16px, 1.4vw, 17px); line-height: 1.5; color: #4C5A51">Straighten your teeth with clear trays you can take out to eat and brush.</p></a><a class="row" href="{{ url('/implants') }}" style="color: #17231C; text-decoration: none; display: flex; flex-direction: column; min-width: 0"><div style="background: #EEF2EC; padding: clamp(10px, 1.6vw, 24px)"><svg viewBox="0 0 200 156" role="img" aria-label="Drawing of an implant between two teeth" style="display: block; width: 100%" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><path fill="#fff" d="M20 40C20 22 64 22 64 40C66 58 57 66 56 82C55 112 50 134 46 134C42 134 44 100 42 96C40 100 42 134 38 134C34 134 29 112 28 82C27 66 18 58 20 40Z"></path><path fill="#fff" d="M136 40C136 22 180 22 180 40C182 58 173 66 172 82C171 112 166 134 162 134C158 134 160 100 158 96C156 100 158 134 154 134C150 134 145 112 144 82C143 66 134 58 136 40Z"></path><path fill="#fff" d="M78 40C78 22 122 22 122 40C124 54 117 62 112 66H88C83 62 76 54 78 40Z"></path><path fill="#C8B18F" d="M91 66H109L107 79H93Z"></path><path fill="#C8B18F" d="M86 79H114V104C114 122 108 136 100 138C92 136 86 122 86 104Z"></path><path d="M85 88L115 93"></path><path d="M85.6 97L114.4 102"></path><path d="M86.4 106L113.6 111"></path><path d="M87.4 115L112.6 120"></path><path d="M89 124L111 129"></path><path stroke-width="1.4" stroke-dasharray="1 5" stroke-linecap="round" d="M14 74H186"></path></svg></div><h3 style="margin: 20px 0 0; font-size: clamp(19px, 2vw, 25px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.2">Dental implants</h3><p style="margin: 8px 0 0; font-size: clamp(16px, 1.4vw, 17px); line-height: 1.5; color: #4C5A51">Replace a missing tooth with one that stays fixed.</p></a><a class="row" href="{{ url('/veneers') }}" style="color: #17231C; text-decoration: none; display: flex; flex-direction: column; min-width: 0"><div style="background: #EEF2EC; padding: clamp(10px, 1.6vw, 24px)"><svg viewBox="0 0 200 156" role="img" aria-label="Drawing of a veneer in front of a tooth" style="display: block; width: 100%" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><path fill="#fff" transform="translate(66 76)" d="M-25 -38C-24 -54 -14 -60 0 -60S24 -54 25 -38L31 34C32 48 24 52 0 52S-32 48 -31 34Z"></path><g stroke-width="1.3" stroke-dasharray="1 5" stroke-linecap="round"><path d="M68 16L134 24M68 128L134 136"></path></g><path fill="#C8B18F" fill-opacity=".75" transform="translate(134 84)" d="M-25 -38C-24 -54 -14 -60 0 -60S24 -54 25 -38L31 34C32 48 24 52 0 52S-32 48 -31 34Z"></path><path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M119 60L116 96"></path></svg></div><h3 style="margin: 20px 0 0; font-size: clamp(19px, 2vw, 25px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.2">Veneers</h3><p style="margin: 8px 0 0; font-size: clamp(16px, 1.4vw, 17px); line-height: 1.5; color: #4C5A51">Restore front teeth that are chipped, worn or stained.</p></a><a class="row" href="{{ url('/treatments') }}" style="color: #17231C; text-decoration: none; display: flex; flex-direction: column; min-width: 0"><div style="background: #EEF2EC; padding: clamp(10px, 1.6vw, 24px)"><svg viewBox="0 0 200 156" role="img" aria-label="Drawing of a tooth and a dental mirror" style="display: block; width: 100%" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><path fill="#fff" d="M46 52C44 30 62 24 76 31C82 34 88 34 94 31C108 24 126 30 124 52C122 72 116 78 114 96C112 116 108 132 102 132C94 132 98 98 85 98S76 132 68 132C62 132 58 116 56 96C54 78 48 72 46 52Z"></path><path stroke-width="7" stroke-linecap="round" d="M139 88L166 137"></path><path stroke="#fff" stroke-width="3.6" stroke-linecap="round" d="M139 88L166 137"></path><circle cx="128" cy="68" r="23" fill="#C8B18F"></circle><circle cx="128" cy="68" r="17" fill="#fff"></circle><path stroke-linecap="round" d="M119 71C120 63 125 59 131 58"></path></svg></div><h3 style="margin: 20px 0 0; font-size: clamp(19px, 2vw, 25px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.2">General dentistry</h3><p style="margin: 8px 0 0; font-size: clamp(16px, 1.4vw, 17px); line-height: 1.5; color: #4C5A51">Root canals, crowns, wisdom teeth, cleaning and care for children.</p></a></div>
+</div>
+</section>
+<section style="background: #1E3B2E; color: #ffffff; box-sizing: border-box; padding: clamp(42px, 9vw, 136px) clamp(22px, 5vw, 72px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 96px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0"><div style="display: flex; flex-direction: column; gap: 32px"><h2 style="margin: 0; font-size: clamp(30px, 3.3vw, 44px); line-height: 1.14; font-weight: 400; letter-spacing: -0.025em; text-wrap: balance">See your plan before you start</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #CFDACF; max-width: 42ch">Before treatment begins, we show you where each tooth is now, where it should finish and how long it is likely to take.</p>
+<dl style="margin: 0; border-bottom: 1px solid #4B6658"><div style="border-top: 1px solid #4B6658; padding: 18px 0; display: flex; flex-wrap: wrap; gap: 2px 24px; font-size: 18px"><dt style="flex: 1 1 150px">20 to 22 hours</dt><dd style="margin: 0; flex: 1.4 1 200px; color: #CFDACF">worn each day</dd></div><div style="border-top: 1px solid #4B6658; padding: 18px 0; display: flex; flex-wrap: wrap; gap: 2px 24px; font-size: 18px"><dt style="flex: 1 1 150px">6 to 8 weeks</dt><dd style="margin: 0; flex: 1.4 1 200px; color: #CFDACF">between check-ups</dd></div><div style="border-top: 1px solid #4B6658; padding: 18px 0; display: flex; flex-wrap: wrap; gap: 2px 24px; font-size: 18px"><dt style="flex: 1 1 150px">6 to 14 months</dt><dd style="margin: 0; flex: 1.4 1 200px; color: #CFDACF">for many mild to moderate cases</dd></div></dl>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px"><a href="{{ url('/clear-aligners') }}" style="background: #ffffff; color: #1E3B2E; text-decoration: none; font-size: 17px; font-weight: 500; padding: 17px 28px; border-radius: 3px">How long could mine take?</a><a href="{{ url('/clear-aligners') }}" style="align-self: flex-start; color: #ffffff; font-size: 17px; font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px; padding: 12px 0">More about clear aligners</a></div></div></div>
+<div style="flex: 1 1 420px; min-width: 0"><div data-component="Plan" data-mode="arch"></div></div>
+</div>
+</div>
+</section>
+<section style="background: #ffffff; color: #17231C; box-sizing: border-box; padding: clamp(42px, 9vw, 136px) clamp(22px, 5vw, 72px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 96px; align-items: center">
+<div style="flex: 1 1 400px; min-width: 0"><img src="{{ asset('images/clinic/aligner-handover.jpg') }}" alt="A dentist handing a box of Tovalign clear aligners to a man in the waiting room" style="display: block; object-fit: cover; width: 100%; aspect-ratio: 1 / 1; border-top-left-radius: clamp(60px, 9vw, 120px)"></div>
+<div style="flex: 1 1 400px; min-width: 0"><div style="display: flex; flex-direction: column; gap: 26px"><h2 style="margin: 0; font-size: clamp(30px, 3.3vw, 44px); line-height: 1.14; font-weight: 400; letter-spacing: -0.025em; text-wrap: balance">Looked after by an expert team</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4C5A51; max-width: 54ch">From your first check-up to your final visit, our expert team looks after your aligners, implants, veneers and root canals.</p>
+<a href="#visit" style="align-self: flex-start; color: #1E3B2E; font-size: 17px; font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px; padding: 12px 0">Book a visit</a></div></div>
+</div>
+</div>
+</section>
+<section style="background: #ffffff; color: #17231C; box-sizing: border-box; padding: 0px clamp(22px, 5vw, 72px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div class="clinic-photo-strip" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch; padding-bottom: clamp(44px, 9vw, 136px)"><div style="flex: 1.35 1 420px; min-width: 0"><img src="{{ asset('images/clinic/reception.jpg') }}" alt="The reception desk in green and wood, with a member of staff" style="display: block; object-fit: cover; width: 100%; height: clamp(320px, 44vw, 580px); object-position: center 40%"></div><div style="flex: 1 1 320px; min-width: 0"><img src="{{ asset('images/clinic/treatment-room.jpg') }}" alt="The treatment room and dental chair" style="display: block; object-fit: cover; width: 100%; height: clamp(320px, 44vw, 580px)"></div></div>
+</div>
+</section>
+<section style="background: #EEF2EC; color: #17231C; box-sizing: border-box; padding: clamp(42px, 9vw, 136px) clamp(22px, 5vw, 72px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 96px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0"><div style="display: flex; flex-direction: column; gap: 26px"><h2 style="margin: 0; font-size: clamp(30px, 3.3vw, 44px); line-height: 1.14; font-weight: 400; letter-spacing: -0.025em; text-wrap: balance">Visiting Kerala, or home on leave?</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4C5A51; max-width: 40ch">Tell us your dates and we will plan your treatment around them, whether you are staying near Alleppey or Amritapuri, or home from abroad.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px"><a href="{{ url('/visiting-kerala') }}" style="align-self: flex-start; background: #1E3B2E; color: #ffffff; text-decoration: none; font-size: 17px; font-weight: 500; padding: 17px 28px; border-radius: 3px">Plan your visit</a><a href="{{ url('/living-abroad') }}" style="align-self: flex-start; color: #1E3B2E; font-size: 17px; font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px; padding: 12px 0">Aligners on leave</a></div></div></div>
+<div style="flex: 1 1 420px; min-width: 0"><dl style="margin: 0; border-bottom: 1px solid #C9D2CA"><div style="border-top: 1px solid #C9D2CA; padding: 20px 0; display: flex; flex-wrap: wrap; gap: 4px 28px"><dt style="flex: 0 0 150px; font-size: 20px; font-weight: 500; line-height: 1.5">One visit</dt><dd style="margin: 0; flex: 1 1 240px; font-size: 18px; line-height: 1.6; color: #4C5A51">Check-ups, cleaning, fillings and many root canals</dd></div><div style="border-top: 1px solid #C9D2CA; padding: 20px 0; display: flex; flex-wrap: wrap; gap: 4px 28px"><dt style="flex: 0 0 150px; font-size: 20px; font-weight: 500; line-height: 1.5">About a week</dt><dd style="margin: 0; flex: 1 1 240px; font-size: 18px; line-height: 1.6; color: #4C5A51">Crowns and veneers, made for you by a dental lab</dd></div><div style="border-top: 1px solid #C9D2CA; padding: 20px 0; display: flex; flex-wrap: wrap; gap: 4px 28px"><dt style="flex: 0 0 150px; font-size: 20px; font-weight: 500; line-height: 1.5">Two trips</dt><dd style="margin: 0; flex: 1 1 240px; font-size: 18px; line-height: 1.6; color: #4C5A51">Implants, with time to heal in between</dd></div></dl></div>
+</div>
+</div>
+</section>
+<section style="background: #ffffff; color: #17231C; box-sizing: border-box; padding: clamp(42px, 9vw, 136px) clamp(22px, 5vw, 72px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 40px"><h2 style="margin: 0; font-size: clamp(30px, 3.3vw, 44px); line-height: 1.14; font-weight: 400; letter-spacing: -0.025em; text-wrap: balance">Rated 5.0 on Google</h2><a href="https://share.google/JyyiMiOx6LHbj0CFr" target="_blank" rel="noopener noreferrer" style="align-self: flex-start; color: #1E3B2E; font-size: 17px; font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px; padding: 12px 0">Read all 41 reviews</a></div><div style="display: flex; flex-wrap: wrap; gap: 40px 56px"><figure style="margin: 0; flex: 1 1 280px; border-top: 1px solid #C9D2CA; padding-top: 24px; display: flex; flex-direction: column; gap: 20px"><blockquote style="margin: 0; font-size: 21px; line-height: 1.5; letter-spacing: -0.01em">“Dr. Farhana was very prompt, professional with the procedure.”</blockquote><figcaption style="font-size: 16px; color: #4C5A51">Arshed Ak</figcaption></figure><figure style="margin: 0; flex: 1 1 280px; border-top: 1px solid #C9D2CA; padding-top: 24px; display: flex; flex-direction: column; gap: 20px"><blockquote style="margin: 0; font-size: 21px; line-height: 1.5; letter-spacing: -0.01em">“Dr Farhana who handled my daughter very well.”</blockquote><figcaption style="font-size: 16px; color: #4C5A51">Binsa Niyas</figcaption></figure><figure style="margin: 0; flex: 1 1 280px; border-top: 1px solid #C9D2CA; padding-top: 24px; display: flex; flex-direction: column; gap: 20px"><blockquote style="margin: 0; font-size: 21px; line-height: 1.5; letter-spacing: -0.01em">“Super friendly and professional staff and doctor!”</blockquote><figcaption style="font-size: 16px; color: #4C5A51">Shafni Shafeeck</figcaption></figure></div>
+</div>
+</section>
+<section style="background: #ffffff; color: #17231C; box-sizing: border-box; padding: clamp(42px, 9vw, 136px) clamp(22px, 5vw, 72px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 40px"><h2 style="margin: 0; font-size: clamp(30px, 3.3vw, 44px); line-height: 1.14; font-weight: 400; letter-spacing: -0.025em; text-wrap: balance">From the blog</h2><a href="{{ url('/blog') }}" style="align-self: flex-start; color: #1E3B2E; font-size: 17px; font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px; padding: 12px 0">All articles</a></div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px">
+@if(isset($latestArticles) && count($latestArticles) > 0)
+    @foreach(array_slice($latestArticles, 0, 3) as $article)
+    <a class="row" href="{{ url('/blog/' . $article['slug']) }}" style="flex: 1 1 300px; min-width: 0; color: #17231C; text-decoration: none; display: flex; align-items: center; gap: 20px">
+        <div style="flex: 0 0 112px; height: 88px; box-sizing: border-box; background: #EEF2EC; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+            @if(!empty($article['image']))
+                <img src="{{ $article['image'] }}" alt="{{ $article['title'] }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+            @else
+                <div style="padding: 14px 10px; width: 100%;">
+                    <svg viewBox="0 0 200 156" role="img" aria-label="{{ $article['category'] ?? 'Dental article' }}" style="display: block; width: 100%;" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><rect x="36" y="26" width="128" height="112" rx="8" fill="#fff"></rect><path d="M36 54H164M66 16V36M134 16V36" stroke-linecap="round"></path><rect x="50" y="66" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="71" y="66" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="92" y="66" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="113" y="66" width="13" height="13" rx="3" fill="#fff"></rect><rect x="134" y="66" width="13" height="13" rx="3" fill="#fff"></rect></svg>
                 </div>
-
-                <div class="hero-image-container">
-                    <div class="hero-image">
-                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=800&auto=format&fit=crop"
-                            alt="Advanced Smile Corrections and Dental Veneers near Oachira and Kayamkulam">
-                    </div>
-                    </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Trust Bar Section -->
-        <section class="trust-bar">
-            <div class="container trust-inner">
-                <div class="trust-item">
-                    <div class="trust-value">4.9 <i class="fas fa-star" style="color: #fbbf24; font-size: 1.75rem;"></i>
-                    </div>
-                    <div class="trust-label">33 Google reviews</div>
-                </div>
-                <div class="trust-item">
-                    <div class="trust-value">8+</div>
-                    <div class="trust-label">Years experience</div>
-                </div>
-                <div class="trust-item">
-                    <div class="trust-value"><i class="fas fa-check-circle"
-                            style="color: var(--primary); font-size: 2.25rem;"></i></div>
-                    <div class="trust-label">Smile Correction &amp;<br>Root Canal Expert</div>
-                </div>
-            </div>
-            <div class="scroll-indicator"><i class="fas fa-chevron-down"></i></div>
-        </section>
-
-        <!-- Bilingual Malayalam Key Info Snippet -->
-        <div class="container">
-            <div class="malayalam-snippet-card">
-                <div class="malayalam-snippet-content">
-                    <span class="malayalam-snippet-badge">
-                        <i class="fas fa-language"></i> പ്രാദേശിക സേവനം • മലയാളം
-                    </span>
-                    <h3 class="malayalam-snippet-title">ഫാമിലി ഡെന്റൽ ക്ലിനിക്ക്, കാഞ്ഞിപ്പുഴ പള്ളിമുക്ക്</h3>
-                    <p class="malayalam-snippet-text">
-                        വള്ളികുന്നം, കാമ്പിശ്ശേരി, ഓച്ചിറ, കരുനാഗപ്പള്ളി, ചൂനാട്, കറ്റാനം, കായംകുളം ഭാഗത്തുള്ളവർക്ക് മികച്ച ഡെന്റൽ ചികിത്സ. അടിയന്തിര പല്ലുവേദനയ്ക്കും ഇംപ്ലാന്റ്, കമ്പിയിടാത്ത ഇൻവിസിബിൾ അലൈനർ ചികിത്സകൾക്കും ഡോ. ഫർഹാനയുടെ നേരിട്ടുള്ള പരിശോധന.
-                    </p>
-                    <div class="malayalam-snippet-timing">
-                        <span><i class="far fa-clock"></i> തിങ്കൾ - ശനി: 9:00 AM - 6:30 PM</span>
-                        <span><i class="fas fa-phone-alt"></i> അടിയന്തിര സഹായം: +91 70127 61098</span>
-                    </div>
-                </div>
-                <div class="malayalam-snippet-actions">
-                    <a href="https://wa.me/917012761098?text=ഹലോ%20ഡോക്ടർ,%20എനിക്ക്%20ചികിത്സയെക്കുറിച്ച്%20കൂടുതൽ%20അറിയണം." target="_blank" class="btn-malayalam-whatsapp">
-                        <i class="fab fa-whatsapp"></i> WhatsApp ബുക്കിംഗ്
-                    </a>
-                    <a href="{{ url('/services') }}" class="btn-malayalam-call">
-                        <i class="fas fa-tooth"></i> എല്ലാ സേവനങ്ങളും
-                    </a>
-                </div>
-            </div>
+            @endif
         </div>
-
-        @include('partials.flagship-services')
-
-        @include('partials.treatment-pillars')
-
-        @include('partials.comprehensive-care')
-
-        @include('partials.doctor-authority')
-
-        @include('partials.smile-gallery')
-
-        @include('partials.regional-directions')
-
-        @include('partials.smile-faq')
-
-        <!-- Why Choose Us / Features Section (NEW) -->
-        <section>
-            <div class="container">
-                <div class="section-header">
-                    <h2>Why Choose FamilyDentalCare?</h2>
-                    <p>We combine advanced technology with compassionate care.</p>
-                </div>
-                <div class="features-grid">
-                    <div class="feature-item">
-                        <div class="service-icon"><i class="fas fa-microscope"></i></div>
-                        <h3>Advanced Technology</h3>
-                        <p>We use state-of-the-art equipment for precise diagnostics and effective treatments.</p>
-                    </div>
-                    <div class="feature-item">
-                        <div class="service-icon"><i class="fas fa-smile-beam"></i></div>
-                        <h3>Pain-Free Experience</h3>
-                        <p>Our priority is your comfort, utilizing modern techniques to minimize discomfort.</p>
-                    </div>
-                    <div class="feature-item">
-                        <div class="service-icon"><i class="fas fa-tags"></i></div>
-                        <h3>Affordable Pricing</h3>
-                        <p>Premium dental care that fits your budget, with flexible payment options available.</p>
-                    </div>
-                    <div class="feature-item">
-                        <div class="service-icon"><i class="fas fa-users"></i></div>
-                        <h3>Family Friendly</h3>
-                        <p>A welcoming environment designed to make patients of all ages feel right at home.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        @include('partials.google-reviews')
-        <!-- Blog Section -->
-        <section class="home-blog-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Latest Dental Insights</h2>
-                    <p>Read the latest guides and articles from our dental experts to keep your smile bright and
-                        healthy.</p>
-                </div>
-
-                <div class="blog-grid-clean">
-                    @foreach($latestArticles as $article)
-                        <article class="blog-card-clean">
-                            @if($article['image'])
-                                <div class="blog-card-clean-image">
-                                    <a href="{{ route('blog.show', $article['slug']) }}">
-                                        <img src="{{ $article['image'] }}" alt="{{ $article['title'] }}">
-                                    </a>
-                                </div>
-                            @endif
-                            <div class="blog-card-clean-meta">
-                                {{ \Carbon\Carbon::parse($article['created_at'])->format('F j, Y') }}
-                            </div>
-                            <h3 class="blog-card-clean-title">
-                                <a href="{{ route('blog.show', $article['slug']) }}">{{ $article['title'] }}</a>
-                            </h3>
-                            <p class="blog-card-clean-excerpt">
-                                {{ $article['excerpt'] }}
-                            </p>
-                            <a href="{{ route('blog.show', $article['slug']) }}" class="blog-card-clean-link">
-                                Read more <span class="arrow-dot"><i class="fas fa-arrow-right"></i></span>
-                            </a>
-                        </article>
-                    @endforeach
-                </div>
-
-                <div style="text-align: center; margin-top: 4rem;">
-                    <a href="{{ route('blog.index') }}" class="btn btn-outline">
-                        <i class="fas fa-newspaper"></i> View All Articles
-                    </a>
-                </div>
-            </div>
-        </section>
-
-
-
-        @include('partials.smile-booking')
-
-        <!-- Final CTA & Community Camp Offer -->
-        <section class="cta-section">
-            <div class="container cta-inner">
-                <h2>Ready to Transform Your Smile?</h2>
-                <p>Book your free consultation with Dr. Farhana (BDS) today. Discuss your treatment options, personalised smile plan and costs before you begin.</p>
-                <div class="hero-actions" style="justify-content: center;">
-                    <a href="tel:+917012761098" class="btn btn-primary">
-                        <i class="fas fa-calendar-alt"></i> Book Free Consultation
-                    </a>
-                    <a href="https://wa.me/917012761098?text=Hello%20Dr.%20Farhana,%20I%20would%20like%20to%20book%20a%20consultation%20at%20Family%20Dental%20Clinic." target="_blank" class="btn btn-outline">
-                        <i class="fab fa-whatsapp"></i> WhatsApp Us
-                    </a>
-                </div>
-
-                <!-- Google Review Standee Card -->
-                <div id="clinic-reviews" class="review-engine-banner" style="margin-top: 3rem; text-align: left;">
-                    <div class="review-engine-info">
-                        <div class="review-engine-stars">
-                            <span class="review-rating-icons" aria-label="5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                            <span class="review-rating-label" style="color: #0f172a; font-weight: 700;">4.9 Rating • 33 Reviews</span>
-                        </div>
-                        <h3>Share Your Experience with FamilyDentalCare</h3>
-                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 0;">
-                            Have you visited Dr. Farhana recently? Take 30 seconds to support FamilyDentalCare with a Google Review. It helps local families find gentle, trustworthy dental care.
-                        </p>
-                    </div>
-                    <a href="{{ config('clinic.google_maps_url') }}" target="_blank" class="btn-google-review">
-                        <i class="fab fa-google"></i> Leave a Google Review
-                    </a>
-                </div>
-            </div>
-        </section>
-
-
-
-        <!-- Location Map Section -->
-        <section class="map-section bg-alt" id="location">
-            <div class="container">
-                <div class="map-header">
-                    <h2>Visit Our Dental Center</h2>
-                    <p>Conveniently located on Changankulangara - Kambisseri Road, Vallikunnam, Kerala 690501</p>
-                </div>
-                <div class="map-container">
-                    <iframe title="FamilyDentalCare clinic location" src="{{ config('clinic.google_maps_embed_url') ?: 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d256.78998224619914!2d76.56302916854486!3d9.121021269878673!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b061b264a857cef%3A0x1008df66628f1f3a!2sFamily%20Dental%20Care%2C%20Kanjippuzha!5e1!3m2!1sen!2sus!4v1793598313647!5m2!1sen!2sus' }}" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Premium Footer -->
-    <footer id="contact">
-        <div class="container">
-            <div class="footer-grid">
-                <!-- Brand Column -->
-                <div class="footer-brand">
-                    <a href="{{ url('/') }}" class="footer-logo">FamilyDentalCare</a>
-                    <p>Cosmetic, implant and family dental care with Dr. Farhana (BDS), welcoming patients from Kayamkulam, Oachira and Karunagappally.</p>
-                </div>
-
-                <!-- Quick Links Column -->
-                <div class="footer-col">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="{{ url('/') }}">Home</a></li>
-                        <li><a href="{{ url('/services') }}">Services Hub</a></li>
-                        <li><a href="{{ url('/services') }}#doctor-bio">Dr. Farhana (BDS)</a></li>
-                        <li><a href="{{ url('/blog') }}">Dental Blog</a></li>
-                    </ul>
-                </div>
-
-                <!-- Services Column -->
-                <div class="footer-col">
-                    <h4>Treatment Pillars</h4>
-                    <ul>
-                        <li><a href="{{ url('/services') }}#aligners">Invisible Aligners</a></li>
-                        <li><a href="{{ url('/services') }}#implants">Dental Implants</a></li>
-                        <li><a href="{{ url('/services') }}#root-canal">Single-Sitting RCT</a></li>
-                        <li><a href="{{ url('/services') }}#root-canal">Ultrasonic Scaling</a></li>
-                    </ul>
-                </div>
-
-                <!-- Contact Column -->
-                <div class="footer-col">
-                    <h4>Contact & Hours</h4>
-                    <div class="footer-contact-item">
-                        <span><i class="fas fa-map-marker-alt"></i></span>
-                        <span>Kanjippuzha Pallimukk, Changankulangara Kambisseri Road, Vallikunnam, Kerala 690501</span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <span><i class="fas fa-phone-alt"></i></span>
-                        <span><a href="tel:+917012761098" style="color: inherit; text-decoration: none;">+91 70127
-                                61098</a></span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <span><i class="far fa-clock"></i></span>
-                        <span>Mon - Sat: 9:00 AM - 6:30 PM<br>Sunday: Closed</span>
-                    </div>
-                </div>
-            </div>
-
-            @include('partials.catchment-footer')
-
-            <div class="footer-bottom">
-                <p>&copy; {{ date('Y') }} FamilyDentalCare. All rights reserved. Designed for Excellence.</p>
-            </div>
+        <div style="min-width: 0">
+            <p style="margin: 0; font-size: 15px; color: #4C5A51">{{ $article['category'] ?? 'Dental Insights' }}</p>
+            <h3 style="margin: 4px 0 0; font-size: 20px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.3">{{ $article['title'] }}</h3>
         </div>
-    </footer>
-
-
-    <script src="{{ asset('js/site-navigation.js') }}?v={{ filemtime(public_path('js/site-navigation.js')) }}" defer></script>
-    <script src="{{ asset('js/review-carousel.js') }}?v={{ filemtime(public_path('js/review-carousel.js')) }}" defer></script>
+    </a>
+    @endforeach
+@else
+    <a class="row" href="{{ url('/living-abroad') }}" style="flex: 1 1 300px; min-width: 0; color: #17231C; text-decoration: none; display: flex; align-items: center; gap: 20px"><div style="flex: 0 0 112px; box-sizing: border-box; background: #EEF2EC; padding: 14px 10px"><svg viewBox="0 0 200 156" role="img" aria-label="Drawing of a calendar with a few days marked" style="display: block; width: 100%;" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><rect x="36" y="26" width="128" height="112" rx="8" fill="#fff"></rect><path d="M36 54H164M66 16V36M134 16V36" stroke-linecap="round"></path><rect x="50" y="66" width="13" height="13" rx="3" fill="#fff"></rect><rect x="71" y="66" width="13" height="13" rx="3" fill="#fff"></rect><rect x="92" y="66" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="113" y="66" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="134" y="66" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="50" y="87" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="71" y="87" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="92" y="87" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="113" y="87" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="134" y="87" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="50" y="108" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="71" y="108" width="13" height="13" rx="3" fill="#C8B18F"></rect><rect x="92" y="108" width="13" height="13" rx="3" fill="#fff"></rect><rect x="113" y="108" width="13" height="13" rx="3" fill="#fff"></rect><rect x="134" y="108" width="13" height="13" rx="3" fill="#fff"></rect></svg></div><div style="min-width: 0"><p style="margin: 0; font-size: 15px; color: #4C5A51">Clear aligners</p><h3 style="margin: 4px 0 0; font-size: 20px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.3">Getting aligners during your leave</h3></div></a>
+    <a class="row" href="{{ url('/implants') }}" style="flex: 1 1 300px; min-width: 0; color: #17231C; text-decoration: none; display: flex; align-items: center; gap: 20px"><div style="flex: 0 0 112px; box-sizing: border-box; background: #EEF2EC; padding: 14px 10px"><svg viewBox="0 0 200 156" role="img" aria-label="Drawing of an implant between two teeth" style="display: block; width: 100%;" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><path fill="#fff" d="M20 40C20 22 64 22 64 40C66 58 57 66 56 82C55 112 50 134 46 134C42 134 44 100 42 96C40 100 42 134 38 134C34 134 29 112 28 82C27 66 18 58 20 40Z"></path><path fill="#fff" d="M136 40C136 22 180 22 180 40C182 58 173 66 172 82C171 112 166 134 162 134C158 134 160 100 158 96C156 100 158 134 154 134C150 134 145 112 144 82C143 66 134 58 136 40Z"></path><path fill="#fff" d="M78 40C78 22 122 22 122 40C124 54 117 62 112 66H88C83 62 76 54 78 40Z"></path><path fill="#C8B18F" d="M91 66H109L107 79H93Z"></path><path fill="#C8B18F" d="M86 79H114V104C114 122 108 136 100 138C92 136 86 122 86 104Z"></path><path d="M85 88L115 93"></path><path d="M85.6 97L114.4 102"></path><path d="M86.4 106L113.6 111"></path><path d="M87.4 115L112.6 120"></path><path d="M89 124L111 129"></path><path stroke-width="1.4" stroke-dasharray="1 5" stroke-linecap="round" d="M14 74H186"></path></svg></div><div style="min-width: 0"><p style="margin: 0; font-size: 15px; color: #4C5A51">Implants</p><h3 style="margin: 4px 0 0; font-size: 20px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.3">Implants or dentures</h3></div></a>
+    <a class="row" href="{{ url('/veneers') }}" style="flex: 1 1 300px; min-width: 0; color: #17231C; text-decoration: none; display: flex; align-items: center; gap: 20px"><div style="flex: 0 0 112px; box-sizing: border-box; background: #EEF2EC; padding: 14px 10px"><svg viewBox="0 0 200 156" role="img" aria-label="Drawing of a veneer in front of a tooth" style="display: block; width: 100%;" fill="none" stroke="#1E3B2E" stroke-width="1.8" stroke-linejoin="round"><path fill="#fff" transform="translate(66 76)" d="M-25 -38C-24 -54 -14 -60 0 -60S24 -54 25 -38L31 34C32 48 24 52 0 52S-32 48 -31 34Z"></path><g stroke-width="1.3" stroke-dasharray="1 5" stroke-linecap="round"><path d="M68 16L134 24M68 128L134 136"></path></g><path fill="#C8B18F" fill-opacity=".75" transform="translate(134 84)" d="M-25 -38C-24 -54 -14 -60 0 -60S24 -54 25 -38L31 34C32 48 24 52 0 52S-32 48 -31 34Z"></path><path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M119 60L116 96"></path></svg></div><div style="min-width: 0"><p style="margin: 0; font-size: 15px; color: #4C5A51">Veneers</p><h3 style="margin: 4px 0 0; font-size: 20px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.3">Porcelain or composite veneers</h3></div></a>
+@endif
+</div>
+</div>
+</section>
+<div id="visit"><div data-component="Enquire" data-topic="Clear aligners"></div></div>
+</main>
+@include('partials.brand-footer')
+</div>
+<script src="{{ asset('js/site/vendor/htm-preact.js') }}"></script>
+<script src="{{ asset('js/site/site.js') }}"></script>
+<script src="{{ asset('js/site/components/Plan.js') }}"></script>
+<script src="{{ asset('js/site/components/Enquire.js') }}"></script>
+<script src="{{ asset('js/site/main.js') }}"></script>
 </body>
-
 </html>
